@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="space_navy">#0B1026</color>
+    <color name="card_bg">#151B3B</color>
+    <color name="card_stroke">#2A3266</color>
+    <color name="neon_cyan">#22D3EE</color>
+    <color name="neon_violet">#A78BFA</color>
+    <color name="neon_pink">#F472B6</color>
+    <color name="neon_amber">#FBBF24</color>
+    <color name="text_primary">#E8EBFF</color>
+    <color name="text_muted">#8F97C7</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

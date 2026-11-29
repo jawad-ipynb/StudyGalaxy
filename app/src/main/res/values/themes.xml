@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.StudyGalaxy" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/neon_cyan</item>
+        <item name="colorOnPrimary">@color/space_navy</item>
+        <item name="android:windowBackground">@drawable/bg_space</item>
+        <item name="android:statusBarColor">@color/space_navy</item>
+        <item name="android:navigationBarColor">@color/space_navy</item>
+    </style>
+</resources>
